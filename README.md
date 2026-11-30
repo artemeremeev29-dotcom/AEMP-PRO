@@ -13,22 +13,6 @@ AEMP PRO — музыкальный плеер, созданный Артёмо�
 - 📂 Фонотека
 - 🧡 Различные цветовые акценты
 
-🚀 Версия 1.4
-
-В обновлении AEMP PRO 1.4 добавлена система встроенных скинов:
-
-- AEMP Classic
-- AEMP Charm
-- AEMP Bliss
-- AEMP Aero
-
-Теперь внешний вид плеера можно менять, выбирая подходящий стиль оформления.
-
-📥 Скачать
-
-Последняя версия: AEMP PRO 1.4
-
-Скачать APK: [добавьте ссылку на актуальный APK]
 
 👨‍💻 Разработчик
 
@@ -36,11 +20,8 @@ Artem Eremeev
 
 Автор и разработчик проекта AEMP.
 
-🔗 Ссылки
+🔗 Ссылка
 
-- GitHub: https://github.com/artemeremeev29-dotcom/AEMP-PRO
-- Официальный сайт: https://artemeremeev29-dotcom.github.io/AEMP-site/
-
----
+- Официальный сайт: https://artemeremeev29-dotcom.github.io/AEMP-site
 
 AEMP PRO — Enjoy the sound! 🧡
